@@ -181,21 +181,10 @@ body{
 
 
 @media(max-width:768px){
-    .brand{
+    .navbar{
         font-size: 15px;
     }
-    .Icons{
-      display: flex;
-    }
-    #cancelIcon{
-        display: none;
-    }
-    #check:checked~.Icons #menuIcon{
-        display:none;
-    }
-    #check:checked~.Icons #cancelIcon{
-        display:flex;
-    }
+    
     .navlinks{
         display: none;
         position:absolute;
@@ -211,17 +200,7 @@ body{
     .link{
         color: white;
     }
-    #check:checked~.navlinks{
-         display:block;
-    }
-    .hero{
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        text-align: center;
-        margin-top: 20px;
-    }
-    .contact{
+   .contact{
         flex-direction: column;
     }
 }
